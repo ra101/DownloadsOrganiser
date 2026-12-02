@@ -1,6 +1,6 @@
 # DownloadsOrganiser
 
-Automatically organizes downloaded files into category folders based on file type.
+Browser extension that automatically organizes downloaded files into category folders based on file type.
 
 ## Table of Contents
 
